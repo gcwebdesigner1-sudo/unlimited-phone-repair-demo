@@ -8,6 +8,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-size='38' font-weight='900' fill='%23ffd200' text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobilePhoneStore","name":"Unlimited Phone Repair & Trade-In, LLC","telephone":"+15404673710","address":{"@type":"PostalAddress","streetAddress":"3227 Melrose Ave NW","addressLocality":"Roanoke","addressRegion":"VA","postalCode":"24017"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"33"},"priceRange":"$"}
+</script>
 <style>
   :root{
     --yellow:#ffd200;
@@ -25,7 +29,8 @@
   img{max-width:100%;display:block}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1150px;margin:0 auto;padding:0 24px}
-  section{padding:90px 0}
+  section{padding:90px 0;scroll-margin-top:80px}
+  ::selection{background:var(--yellow);color:var(--black)}
   h1,h2,h3{font-family:'Archivo Black',sans-serif;line-height:1.05;text-transform:uppercase;letter-spacing:-.01em}
   h2{font-size:clamp(2rem,4.4vw,3rem);margin:.4rem 0 1rem}
   .mark{background:linear-gradient(180deg,transparent 58%,var(--yellow) 58%)}
@@ -46,6 +51,7 @@
   .nav ul a{font-weight:600;font-size:.95rem;color:#ccc}
   .nav ul a:hover{color:var(--yellow)}
   .btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;border-radius:10px;padding:14px 26px;transition:.18s;text-transform:uppercase;font-size:.95rem;letter-spacing:.03em}
+  .btn:active{transform:translateY(0) scale(.97)}
   .btn-yellow{background:var(--yellow);color:var(--black);box-shadow:0 8px 22px rgba(255,210,0,.35)}
   .btn-yellow:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,210,0,.5)}
   .btn-red{background:var(--red);color:#fff}
@@ -58,10 +64,16 @@
   .hamb{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:#fff}
 
   .hero{background:var(--black);color:#fff;position:relative;overflow:hidden;padding:90px 0 80px}
-  .hero::before{content:"";position:absolute;inset:0;background:url('images/maps3.jpg') center 60%/cover;opacity:.22}
-  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,10,10,.96) 35%,rgba(10,10,10,.55))}
-  .hero .wrap{position:relative;z-index:2}
-  .hero h1{font-size:clamp(2.6rem,6vw,4.6rem);max-width:820px}
+  .hero::before{content:"";position:absolute;inset:0;background:url('images/maps3.jpg') center 60%/cover;opacity:.25}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,10,10,.97) 35%,rgba(10,10,10,.6))}
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+  .hero h1{font-size:clamp(2.4rem,5vw,3.9rem);max-width:820px}
+  .hero-card{transform:rotate(-2.5deg);border:3px solid #fff;border-radius:14px;box-shadow:14px 14px 0 var(--yellow);overflow:hidden;background:#fff;transition:.25s}
+  .hero-card:hover{transform:rotate(-1deg) scale(1.01)}
+  .hero-card img{width:100%;height:auto;display:block}
+  .hero-card img.bldg{height:225px;object-fit:cover;object-position:center 62%;border-top:3px solid #fff}
+  .hero-card .cap{background:var(--black);color:#fff;font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:.85rem;letter-spacing:.06em;padding:12px 16px;text-align:center}
+  .hero-card .cap em{color:var(--yellow);font-style:normal}
   .hero h1 .y{color:var(--yellow)}
   .hero h1 .r{color:var(--red);-webkit-text-stroke:1px #fff3}
   .hero p.sub{margin:22px 0 32px;font-size:1.15rem;color:#d4d2c8;max-width:560px}
@@ -137,14 +149,19 @@
   footer{background:var(--black);color:#bbb;padding:34px 0;font-size:.92rem;border-top:4px solid var(--yellow)}
   footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
   footer .logo .top{font-size:1.15rem;color:#fff}
-  .reveal{opacity:0;transform:translateY(24px);transition:.6s ease}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1;transform:none}
+  .svc-grid>*:nth-child(3n+2),.rev-grid>*:nth-child(2){transition-delay:.09s}
+  .svc-grid>*:nth-child(3n),.rev-grid>*:nth-child(3){transition-delay:.18s}
+  .rev-grid>.rev:nth-child(2){box-shadow:6px 6px 0 var(--red)}
   .float-call{display:none;position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--red);box-shadow:0 10px 26px rgba(224,31,31,.5);place-items:center;font-size:1.4rem}
 
   @media(max-width:960px){
     .svc-grid,.rev-grid{grid-template-columns:1fr 1fr}
-    .why .wrap,.contact-grid{grid-template-columns:1fr;gap:44px}
+    .why .wrap,.contact-grid,.hero .wrap{grid-template-columns:1fr;gap:44px}
     .photo-band{grid-template-columns:1fr}
+    .hero-card{max-width:520px}
+    .hero-card img{height:300px}
   }
   @media(max-width:680px){
     section{padding:62px 0}
@@ -157,6 +174,9 @@
     .why-ph img{height:380px}
     .price-tag{left:6px}
     .float-call{display:grid}
+    .topbar{font-size:.8rem}
+    .hero{padding:64px 0 60px}
+    .hero-card{box-shadow:9px 9px 0 var(--yellow)}
   }
 </style>
 </head>
@@ -185,17 +205,24 @@
 
 <section class="hero">
   <div class="wrap">
-    <span class="kicker" style="color:var(--yellow)">Melrose Ave NW · Roanoke, Virginia</span>
-    <h1><span class="y">Unlock!</span> Buy! Sell!<br><span class="r">Repair!</span> Trade!</h1>
-    <p class="sub">Roanoke's one-stop phone shop. <b>iPhone, Apple &amp; Samsung specialists</b> — with unbeatable prices, fast turnaround, and <b>cash for your old phones.</b></p>
-    <div class="hero-ctas">
-      <a class="btn btn-yellow" href="tel:+15404673710">📞 Free repair quote</a>
-      <a class="btn btn-line" href="#trade">💵 Trade in your phone</a>
+    <div>
+      <span class="kicker" style="color:var(--yellow)">Melrose Ave NW · Roanoke, Virginia</span>
+      <h1><span class="y">Unlock!</span> Buy! Sell!<br><span class="r">Repair!</span> Trade!</h1>
+      <p class="sub">Roanoke's one-stop phone shop. <b>iPhone, Apple &amp; Samsung specialists</b> — with unbeatable prices, fast turnaround, and <b>cash for your old phones.</b></p>
+      <div class="hero-ctas">
+        <a class="btn btn-yellow" href="tel:+15404673710">📞 Free repair quote</a>
+        <a class="btn btn-line" href="#trade">💵 Trade in your phone</a>
+      </div>
+      <div class="trust">
+        <div><b>4.7 <span class="stars">★</span></b><span>33 Google reviews</span></div>
+        <div><b>Unbeatable</b><span>prices — customers' words</span></div>
+        <div><b>Same-day</b><span>most repairs</span></div>
+      </div>
     </div>
-    <div class="trust">
-      <div><b>4.7 <span class="stars">★</span></b><span>33 Google reviews</span></div>
-      <div><b>Unbeatable</b><span>prices — customers' words</span></div>
-      <div><b>Same-day</b><span>most repairs</span></div>
+    <div class="hero-card">
+      <img src="images/maps1-crop.jpg" alt="Unlimited Phone Repair & Trade-In sign on Melrose Ave NW, Roanoke VA">
+      <img class="bldg" src="images/maps3.jpg" alt="Unlimited Phone Repair storefront on Melrose Ave NW">
+      <div class="cap">The sign says it all — <em>find us on Melrose</em></div>
     </div>
   </div>
 </section>
@@ -221,8 +248,8 @@
       <div class="svc reveal"><div class="ic">🛡️</div><h3>Cases &amp; Accessories</h3><p><b>A wide wall of cases</b>, chargers and screen protectors — installed for you before you leave.</p></div>
     </div>
     <div class="photo-band">
-      <img class="sign reveal" src="images/maps1.jpg" alt="Unlimited Phone Repair & Trade-In sign on Melrose Ave, Roanoke">
-      <img class="work reveal" src="images/maps2.jpg" alt="Tablet repair at Unlimited Phone Repair">
+      <img class="sign reveal" src="images/maps2.jpg" alt="Tablet repair at Unlimited Phone Repair">
+      <img class="work reveal" src="images/stock-devices.jpg" alt="Phones, tablets and laptops we service">
     </div>
   </div>
 </section>

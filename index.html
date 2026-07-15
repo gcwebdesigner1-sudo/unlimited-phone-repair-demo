@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unlimited Phone Repair &amp; Trade-In — iPhone &amp; Samsung Repair in Roanoke, VA | (540) 467-3710</title>
+<meta name="description" content="Unlimited Phone Repair & Trade-In on Melrose Ave repairs iPhones, Apple devices and Samsungs — plus unlock, buy, sell and trade. Call (540) 467-3710.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --yellow:#ffd200;
+    --red:#e01f1f;
+    --black:#111111;
+    --coal:#1b1b1b;
+    --paper:#fffdf5;
+    --line:#e9e4d2;
+    --muted:#5f5c50;
+    --r:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Archivo',sans-serif;background:var(--paper);color:var(--black);line-height:1.6;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1150px;margin:0 auto;padding:0 24px}
+  section{padding:90px 0}
+  h1,h2,h3{font-family:'Archivo Black',sans-serif;line-height:1.05;text-transform:uppercase;letter-spacing:-.01em}
+  h2{font-size:clamp(2rem,4.4vw,3rem);margin:.4rem 0 1rem}
+  .mark{background:linear-gradient(180deg,transparent 58%,var(--yellow) 58%)}
+  .kicker{font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--red);font-size:.85rem}
+  .lead{color:var(--muted);font-size:1.05rem;max-width:620px}
+  .lead b,p b{color:var(--black)}
+
+  .topbar{background:var(--red);color:#fff;text-align:center;font-weight:700;font-size:.93rem;padding:9px 16px}
+  .topbar a{text-decoration:underline}
+
+  header{position:sticky;top:0;z-index:50;background:var(--black);color:#fff;border-bottom:4px solid var(--yellow)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .logo{display:flex;flex-direction:column;line-height:1}
+  .logo .top{font-family:'Archivo Black',sans-serif;font-size:1.5rem;text-transform:uppercase}
+  .logo .top em{font-style:italic;color:var(--yellow)}
+  .logo small{font-size:.6rem;font-weight:700;letter-spacing:.26em;color:#bbb;text-transform:uppercase;margin-top:3px}
+  .nav ul{display:flex;gap:26px;list-style:none}
+  .nav ul a{font-weight:600;font-size:.95rem;color:#ccc}
+  .nav ul a:hover{color:var(--yellow)}
+  .btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;border-radius:10px;padding:14px 26px;transition:.18s;text-transform:uppercase;font-size:.95rem;letter-spacing:.03em}
+  .btn-yellow{background:var(--yellow);color:var(--black);box-shadow:0 8px 22px rgba(255,210,0,.35)}
+  .btn-yellow:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,210,0,.5)}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(224,31,31,.4)}
+  .btn-line{border:2px solid #ffffff40;color:#fff}
+  .btn-line:hover{border-color:var(--yellow);color:var(--yellow)}
+  .btn-dark{background:var(--black);color:#fff}
+  .btn-dark:hover{transform:translateY(-2px)}
+  .nav .btn{padding:11px 18px;font-size:.85rem}
+  .hamb{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:#fff}
+
+  .hero{background:var(--black);color:#fff;position:relative;overflow:hidden;padding:90px 0 80px}
+  .hero::before{content:"";position:absolute;inset:0;background:url('images/maps3.jpg') center 60%/cover;opacity:.22}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,10,10,.96) 35%,rgba(10,10,10,.55))}
+  .hero .wrap{position:relative;z-index:2}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.6rem);max-width:820px}
+  .hero h1 .y{color:var(--yellow)}
+  .hero h1 .r{color:var(--red);-webkit-text-stroke:1px #fff3}
+  .hero p.sub{margin:22px 0 32px;font-size:1.15rem;color:#d4d2c8;max-width:560px}
+  .hero p.sub b{color:#fff}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .trust{display:flex;gap:28px;margin-top:40px;flex-wrap:wrap}
+  .trust div b{display:block;font-family:'Archivo Black',sans-serif;font-size:1.3rem}
+  .trust div span{font-size:.85rem;color:#b9b6a9}
+  .stars{color:var(--yellow);letter-spacing:1px}
+
+  .shout{background:var(--yellow);padding:15px 0;overflow:hidden;white-space:nowrap;border-top:4px solid var(--black);border-bottom:4px solid var(--black)}
+  .shout-track{display:inline-block;animation:mv 20s linear infinite;font-family:'Archivo Black',sans-serif;font-size:1.05rem;text-transform:uppercase;color:var(--black)}
+  .shout-track span{margin:0 18px}
+  .shout-track .x{color:var(--red)}
+  @keyframes mv{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+  .svc{background:#fff;border:2px solid var(--black);border-radius:var(--r);padding:28px 26px;position:relative;transition:.2s;box-shadow:6px 6px 0 var(--black)}
+  .svc:hover{transform:translate(-3px,-3px);box-shadow:10px 10px 0 var(--black)}
+  .svc .ic{width:52px;height:52px;border-radius:12px;background:var(--yellow);border:2px solid var(--black);display:grid;place-items:center;font-size:1.4rem;margin-bottom:16px}
+  .svc h3{font-size:1.05rem;margin-bottom:8px}
+  .svc p{color:var(--muted);font-size:.94rem}
+  .svc p b{color:var(--black)}
+
+  .photo-band{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:52px}
+  .photo-band img{border-radius:var(--r);border:2px solid var(--black);width:100%;height:340px;object-fit:cover}
+  .photo-band .sign{object-position:center}
+  .photo-band .work{object-position:center 40%}
+
+  .why{background:var(--coal);color:#fff}
+  .why .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .why h2 .y{color:var(--yellow)}
+  .why .lead{color:#c9c6ba}
+  .ticks{margin-top:26px;display:grid;gap:16px}
+  .tick{display:flex;gap:14px}
+  .tick .t{flex:none;width:30px;height:30px;border-radius:8px;background:var(--yellow);color:var(--black);display:grid;place-items:center;font-weight:800}
+  .tick p{font-size:.98rem;color:#c9c6ba}
+  .tick p b{color:#fff}
+  .why-ph{position:relative}
+  .why-ph img{border-radius:var(--r);border:2px solid #ffffff30;width:100%;height:500px;object-fit:cover;object-position:center 30%}
+  .price-tag{position:absolute;top:-16px;left:-14px;background:var(--red);color:#fff;font-family:'Archivo Black',sans-serif;text-transform:uppercase;padding:14px 20px;border-radius:12px;transform:rotate(-4deg);box-shadow:0 14px 30px rgba(0,0,0,.4);line-height:1.2}
+  .price-tag small{display:block;font-family:'Archivo',sans-serif;font-weight:700;font-size:.7rem;letter-spacing:.1em}
+
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+  .rev{background:#fff;border:2px solid var(--black);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:14px;box-shadow:6px 6px 0 var(--yellow)}
+  .rev p{color:#454337;font-size:.95rem;flex:1}
+  .rev .who{display:flex;gap:12px;align-items:center}
+  .rev .av{width:42px;height:42px;border-radius:50%;background:var(--black);color:var(--yellow);display:grid;place-items:center;font-weight:800}
+  .rev .who b{display:block;font-size:.95rem}
+  .rev .who span{font-size:.8rem;color:var(--muted)}
+  .score-line{display:flex;align-items:center;gap:16px;margin-top:6px}
+  .score-line .n{font-family:'Archivo Black',sans-serif;font-size:3.4rem;color:var(--red);line-height:1}
+
+  .cta{background:var(--yellow);border:3px solid var(--black);border-radius:24px;text-align:center;padding:70px 30px;box-shadow:10px 10px 0 var(--black)}
+  .cta h2{margin-bottom:6px}
+  .cta p{color:#4a4636;max-width:520px;margin:0 auto 26px;font-weight:600}
+  .cta .phone{font-family:'Archivo Black',sans-serif;font-size:clamp(2rem,5vw,3.2rem);display:block;margin-bottom:22px;color:var(--black)}
+  .cta .phone:hover{color:var(--red)}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .c-item{display:flex;gap:16px;padding:20px 0;border-bottom:2px solid var(--line)}
+  .c-item:last-child{border-bottom:0}
+  .c-item .ic{flex:none;width:46px;height:46px;border-radius:12px;background:var(--yellow);border:2px solid var(--black);display:grid;place-items:center;font-size:1.2rem}
+  .c-item b{display:block}
+  .c-item p,.c-item a.lk{color:var(--muted);font-size:.95rem}
+  .c-item a.lk{font-weight:700;color:var(--red)}
+  .map-ph{border-radius:var(--r);overflow:hidden;border:2px solid var(--black);position:relative;box-shadow:8px 8px 0 var(--yellow)}
+  .map-ph img{width:100%;height:430px;object-fit:cover;object-position:center 65%}
+  .map-ph .ov{position:absolute;inset:auto 0 0 0;background:linear-gradient(180deg,transparent,rgba(10,10,10,.93));padding:60px 24px 22px;color:#fff}
+  .map-ph .ov b{font-family:'Archivo Black',sans-serif;text-transform:uppercase}
+  .map-ph .ov p{font-size:.9rem;color:#d4d2c8}
+
+  footer{background:var(--black);color:#bbb;padding:34px 0;font-size:.92rem;border-top:4px solid var(--yellow)}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  footer .logo .top{font-size:1.15rem;color:#fff}
+  .reveal{opacity:0;transform:translateY(24px);transition:.6s ease}
+  .reveal.in{opacity:1;transform:none}
+  .float-call{display:none;position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--red);box-shadow:0 10px 26px rgba(224,31,31,.5);place-items:center;font-size:1.4rem}
+
+  @media(max-width:960px){
+    .svc-grid,.rev-grid{grid-template-columns:1fr 1fr}
+    .why .wrap,.contact-grid{grid-template-columns:1fr;gap:44px}
+    .photo-band{grid-template-columns:1fr}
+  }
+  @media(max-width:680px){
+    section{padding:62px 0}
+    .nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:var(--black);flex-direction:column;gap:0;padding:8px 0;border-bottom:4px solid var(--yellow)}
+    .nav ul.open{display:flex}
+    .nav ul li{padding:13px 26px}
+    .hamb{display:block}
+    .nav .btn span{display:none}
+    .svc-grid,.rev-grid{grid-template-columns:1fr}
+    .why-ph img{height:380px}
+    .price-tag{left:6px}
+    .float-call{display:grid}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">📱 iPhone cracked? Samsung dead? <b>Get a free quote today</b> — call <a href="tel:+15404673710"><b>(540) 467-3710</b></a></div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">
+      <span class="top"><em>Unlimited</em> Phone Repair</span>
+      <small>&amp; Trade-In · Roanoke, VA</small>
+    </a>
+    <ul id="menu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#trade">Trade-In</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn btn-yellow" href="tel:+15404673710">📞 <span>(540) 467-3710</span></a>
+      <button class="hamb" id="hamb" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="kicker" style="color:var(--yellow)">Melrose Ave NW · Roanoke, Virginia</span>
+    <h1><span class="y">Unlock!</span> Buy! Sell!<br><span class="r">Repair!</span> Trade!</h1>
+    <p class="sub">Roanoke's one-stop phone shop. <b>iPhone, Apple &amp; Samsung specialists</b> — with unbeatable prices, fast turnaround, and <b>cash for your old phones.</b></p>
+    <div class="hero-ctas">
+      <a class="btn btn-yellow" href="tel:+15404673710">📞 Free repair quote</a>
+      <a class="btn btn-line" href="#trade">💵 Trade in your phone</a>
+    </div>
+    <div class="trust">
+      <div><b>4.7 <span class="stars">★</span></b><span>33 Google reviews</span></div>
+      <div><b>Unbeatable</b><span>prices — customers' words</span></div>
+      <div><b>Same-day</b><span>most repairs</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="shout" aria-hidden="true">
+  <div class="shout-track">
+    <span>Unlock!</span><span class="x">★</span><span>Buy!</span><span class="x">★</span><span>Sell!</span><span class="x">★</span><span>Repair!</span><span class="x">★</span><span>Trade!</span><span class="x">★</span><span>Accessories!</span><span class="x">★</span><span>Prepaid Activation!</span><span class="x">★</span>
+    <span>Unlock!</span><span class="x">★</span><span>Buy!</span><span class="x">★</span><span>Sell!</span><span class="x">★</span><span>Repair!</span><span class="x">★</span><span>Trade!</span><span class="x">★</span><span>Accessories!</span><span class="x">★</span><span>Prepaid Activation!</span><span class="x">★</span>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="kicker">What we do</span>
+    <h2>Phones fixed. <span class="mark">Phones traded.</span><br>Problems solved.</h2>
+    <p class="lead"><b>Specializing in iPhones, Apple devices and Samsungs</b> — with a wide wall of cases and accessories to walk out fully loaded.</p>
+    <div class="svc-grid">
+      <div class="svc reveal"><div class="ic">🍎</div><h3>iPhone &amp; Apple Repair</h3><p>Screens, batteries, ports and glass on <b>iPhones, iPads and Apple devices</b> — our specialty.</p></div>
+      <div class="svc reveal"><div class="ic">📱</div><h3>Samsung Repair</h3><p>Galaxy screens, batteries and charging issues <b>fixed fast</b> — looking like new again.</p></div>
+      <div class="svc reveal"><div class="ic">🔓</div><h3>Phone Unlocking</h3><p><b>Unlock your phone for any carrier</b> — travel, switch or resell without limits.</p></div>
+      <div class="svc reveal"><div class="ic">💵</div><h3>Buy · Sell · Trade</h3><p>Upgrade for less. <b>Cash for your old phones</b> and quality tested pre-owned devices.</p></div>
+      <div class="svc reveal"><div class="ic">📶</div><h3>Prepaid Activation</h3><p><b>Prepaid cell phone activation</b> done in-store, on the spot — no contracts, no hassle.</p></div>
+      <div class="svc reveal"><div class="ic">🛡️</div><h3>Cases &amp; Accessories</h3><p><b>A wide wall of cases</b>, chargers and screen protectors — installed for you before you leave.</p></div>
+    </div>
+    <div class="photo-band">
+      <img class="sign reveal" src="images/maps1.jpg" alt="Unlimited Phone Repair & Trade-In sign on Melrose Ave, Roanoke">
+      <img class="work reveal" src="images/maps2.jpg" alt="Tablet repair at Unlimited Phone Repair">
+    </div>
+  </div>
+</section>
+
+<section id="trade" class="why">
+  <div class="wrap">
+    <div>
+      <span class="kicker" style="color:var(--yellow)">The Melrose Ave difference</span>
+      <h2>Prices so good,<br><span class="y">they leave reviews about it.</span></h2>
+      <p class="lead">33 Google reviews and the same words keep showing up: <b style="color:#fff">friendly, fast, unbeatable prices.</b></p>
+      <div class="ticks">
+        <div class="tick reveal"><span class="t">✓</span><p><b>"The price is unbeatable"</b> — a customer whose phone was run over. We fixed it anyway.</p></div>
+        <div class="tick reveal"><span class="t">✓</span><p><b>Owner-operated service.</b> One reviewer had the owner come in from home just to help her.</p></div>
+        <div class="tick reveal"><span class="t">✓</span><p><b>Quality work, done quickly</b> — phones leave "looking like new."</p></div>
+        <div class="tick reveal"><span class="t">✓</span><p><b>Everything phones under one roof</b> — repair it, unlock it, trade it, case it, activate it.</p></div>
+      </div>
+      <div style="margin-top:30px"><a class="btn btn-yellow" href="tel:+15404673710">📞 Call (540) 467-3710</a></div>
+    </div>
+    <div class="why-ph reveal">
+      <img src="images/stock-iphone.jpg" alt="iPhones and accessories">
+      <div class="price-tag">Cash for<br>old phones<small>Buy · Sell · Trade-In</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <span class="kicker">Real Google reviews</span>
+    <h2>Roanoke <span class="mark">vouches for us.</span></h2>
+    <div class="score-line"><div class="n">4.7</div><div><div class="stars" style="font-size:1.2rem;color:#f5a623">★★★★★</div><span style="color:var(--muted);font-size:.9rem">33 Google reviews</span></div></div>
+    <div class="rev-grid">
+      <div class="rev reveal"><div class="stars" style="color:#f5a623">★★★★★</div><p>"My phone was ran over at the parkway and I thought it would be done for… <b>fixed very quickly and the price is unbeatable.</b> I will definitely continue business with them."</p><div class="who"><div class="av">A</div><div><b>AP B.</b><span>Google review</span></div></div></div>
+      <div class="rev reveal"><div class="stars" style="color:#f5a623">★★★★★</div><p>"ABSOLUTELY PHENOMENAL. This gentleman <b>came out from his house to the shop</b> to help me get my phone taken care of."</p><div class="who"><div class="av">K</div><div><b>Kimberly M.</b><span>Google review</span></div></div></div>
+      <div class="rev reveal"><div class="stars" style="color:#f5a623">★★★★★</div><p>"The owner was professional, he fixed my granddaughter's iPhone quickly and <b>it looked like new.</b> He also has a wide selection of phone cases."</p><div class="who"><div class="av">C</div><div><b>Correlli R.</b><span>Google review</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <h2>Broken phone? Old phone?<br>Either way — <span style="color:var(--red)">bring it in.</span></h2>
+      <p>Free quotes on every repair. Cash offers on every trade. Opens 10 AM on Melrose Ave.</p>
+      <a class="phone" href="tel:+15404673710">(540) 467-3710</a>
+      <a class="btn btn-dark" href="tel:+15404673710">📞 Call now</a>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="kicker">Come see us</span>
+      <h2>On Melrose,<br><span class="mark">easy parking.</span></h2>
+      <div class="c-item"><div class="ic">📍</div><div><b>Address</b><p>3227 Melrose Ave NW, Roanoke, VA 24017</p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=unlimited%20phones%20Repair%20%26%20Trading%2C%20Roanoke%2C%20VA" target="_blank" rel="noopener">Open in Google Maps →</a></div></div>
+      <div class="c-item"><div class="ic">📞</div><div><b>Call us</b><a class="lk" href="tel:+15404673710">(540) 467-3710</a></div></div>
+      <div class="c-item"><div class="ic">🕙</div><div><b>Hours</b><p>Doors open at 10 AM — free quotes all day.</p></div></div>
+      <div class="c-item"><div class="ic">⭐</div><div><b>4.7 stars on Google</b><p>33 reviews from Roanoke customers</p></div></div>
+    </div>
+    <div class="map-ph reveal">
+      <img src="images/maps3.jpg" alt="Unlimited Phone Repair & Trade-In storefront on Melrose Ave NW, Roanoke VA">
+      <div class="ov"><b>Unlimited Phone Repair &amp; Trade-In</b><p>Repair · Unlock · Buy · Sell · Trade — 3227 Melrose Ave NW.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#" class="logo"><span class="top"><em>Unlimited</em> Phone Repair</span></a>
+    <div>© 2026 Unlimited Phone Repair &amp; Trade-In, LLC · Roanoke, VA · <a href="tel:+15404673710" style="color:var(--yellow);font-weight:700">(540) 467-3710</a></div>
+  </div>
+</footer>
+
+<a class="float-call" href="tel:+15404673710" aria-label="Call Unlimited Phone Repair">📞</a>
+
+<script>
+  const hamb=document.getElementById('hamb'),menu=document.getElementById('menu');
+  hamb.addEventListener('click',()=>menu.classList.toggle('open'));
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
